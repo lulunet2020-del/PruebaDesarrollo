@@ -1,0 +1,18 @@
+¿Qué consideras una buena práctica que aplicas siempre en tus desarrollos y por qué?
+una buena identacion
+comentar si sabemos que el proyecto rotara y se integra con otros desarrolladores
+manejo simple y necesario de las funciones usadas
+
+¿Cuándo y por qué usar GIT y GitHub?
+git para individual GitHub para colaborativo
+
+¿En la Informatica y en específico en el Desarrollo de Software que es lo más importante antes de
+Iniciar con el Desarrollo. ?
+
+tener claro todos los requerimientos levantados
+
+¿Si te pido realizar algo fuera de la expectativa de tu cargo, como lo tomas? ¿Si no sabes lo que te
+solicito es motivo de discusión o aprendizaje, como lo abortas paso a paso?
+
+Todo lo tomo como crecimiento ,lo tomo como aprendizaje
+

@@ -1,0 +1,30 @@
+Sección 2 – Lógica de Programación (40 puntos)
+Desarrolla las siguientes funciones en el lenguaje que prefieras (PHP o JavaScript). Escribe código
+limpio y comenta si lo consideras necesario.
+1. Palabra más larga: Dada una cadena, encuentra la palabra más larga.
+2. Paréntesis balanceados: Implementa una función que retorne true si los paréntesis están
+balanceados.
+3. Frecuencia de caracteres: Crea una función que cuente la frecuencia de cada letra en una
+cadena.
+4. FizzBuzz extendido: Imprime los números del 1 al 100 según la regla Fizz, Buzz, FizzBuzz (y
+solo positivos).
+5. Define un modelo de datos donde podamos registrar información de visitas que realizamos
+a diferentes puntos de gestión y luego podamos construir un modelo analítico para poder
+visualizar que tan lejos esta un punto de otro y cuáles son los puntos que mayor cantidad de
+visitas se han ejecutado, cuáles son los puntos donde más se demoran dichas visitas. 
+
+	
+ 	MODELO DE DATOS (analítico/Operacional):
+
+ 1.Modelo de Datos Operacional (OLTP -  Procesamiento de Transacciones en Línea): Donde registramos cada visita individual a medida que ocurren.
+   	Este modelo se centra en la integridad transaccional y el registro detallado de cada evento. Se compone de dos 	tablas     	principales: PuntoGestion y Visita.
+
+ 2.Modelo de Datos Analítico (OLAP o Data Mart - Procesamiento Analítico en Línea): Una estructura optimizada para el análisis, la agregación y el cálculo 	de          métricas clave.
+	Este modelo está diseñado para responder eficientemente a las preguntas analíticas requeridas:
+	¿Qué tan lejos está un punto de otro? (Requiere cálculo de distancias geográficas).
+	¿Cuáles son los puntos que mayor cantidad de visitas han recibido? (Requiere agregación de conteo).
+	¿Cuáles son los puntos donde más se demoran dichas visitas? (Requiere agregación de tiempo promedio/total).
+	Podemos utilizar una Tabla de Hechos (Fact Table) llamada FactVisitasAgregadas y una Tabla de Dimensiones 	(Dimension Table) llamada DimPunto, siguiendo un esquema de estrella simplificado.
+
+
+

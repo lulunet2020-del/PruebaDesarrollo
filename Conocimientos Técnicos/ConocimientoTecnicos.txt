@@ -1,0 +1,42 @@
+Sección 1 – Conocimientos Técnicos (15 puntos)
+
+1. ¿Cuál es la diferencia entre '==' y '===' en PHP?
+ 	 ==   solo compara el valor
+ 	 ===  compara el valor y el tipo de dato
+2. ¿Qué valor retorna 'NaN == NaN' en JavaScript y por qué?
+	False ya que NaN (Not a number) numero no valido,no se igualaría incluido
+	la misma expresión 	
+3. ¿Qué hace .on('click', ...) comparado con .click() en jQuery?
+	onClic  se asigna a elementos padre para que hereden los eventos esto genera dinamismo,con .clic
+	no heredaria eventos mas que todo para algo que nunca va cambiar
+4. ¿Qué diferencia hay entre INNER JOIN y LEFT JOIN en SQL?
+	inner join te retorna solo los registros que sus llaves hagan macth en las dos tablas igualadas
+	left join te retorna solo los registros que sus llaves hagan macth solo en la tabla izquierda
+ 	
+5. ¿Qué es una condición falsy? Da tres ejemplos en PHP y JavaScript.
+ 	Condicion que nos dice como interpreta el lenguaje de programacion una condicion falsa 
+	por ejemplo
+
+	JS : el numero 0,NaN,cadena vacia
+
+		let elementos = 0;
+if (elementos) {
+  console.log("Si hay elementos");
+} else {
+  console.log("No hay elementos ."); (en todos los casos,retornarian el else-falsy)
+}
+	
+	PHP :igualmente el numero 0,cadena "0",[] una array vacío
+
+<?php
+$elementos = 0;
+if ($elementos) {
+  echo "Si hay elementos";
+} else {
+  echo "No hay elementos"; (en todos los casos,retornarian el else-falsy)
+
+}
+?>
+
+
+	
